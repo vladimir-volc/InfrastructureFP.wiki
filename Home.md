@@ -2,7 +2,7 @@
 
 This project is meant for creation of IT system for automated management and analysis of IT infrastructure's events, processes, and data. 
 
-The main requirements of IT system for automated management and analysis of IT infrastructure's events, processes, and data are, as follows:
+The main requirements of IT system for automated management and analysis of IT infrastructure's events, processes, and data are as follows:
 
 **1. Сross-platform support**
 
@@ -12,6 +12,8 @@ The main requirements of IT system for automated management and analysis of IT i
 
 **4. Distributivity and Flexibility**
 
+
+**General system requirements** :
 
 Based on main requirement "**4. Distributivity and Flexibility**" it is proposed to split system into four subsystems:
 
@@ -23,5 +25,6 @@ Based on main requirement "**4. Distributivity and Flexibility**" it is proposed
 
 4. Subsystem for data ETL (Extract, Transform, Load) and data transfer (called **InfrastructureFPData**).
 
-See following diagram for **InfrastructureFP** subsystem's dependences.
+See the following diagram for **InfrastructureFP** subsystem's dependences:
 
+**InfrastructureFPAdministration** <-**InfrastructureFPEvents** <-**InfrastructureFPProcesses** <-**InfrastructureFPData**
