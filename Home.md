@@ -17,7 +17,7 @@ The main requirements of IT system for automated management and analysis of IT i
 
 Based on main requirement "**1. Сross-platform support**" it is decided that common development and execution environment platform for **InfrastructureFP** project will be used JAVA (>= v1.7).
 
-Based on main requirement "**1. Сross-platform support**" the **InfrastructureFP** IT system should have possibility to work with different SGBDs (MySql,  MariaSql, MSSSQL, others) to store and process **InfrastructureFP** IT system information.
+Based on main requirement "**1. Сross-platform support**" the **InfrastructureFP** IT system should have possibility to work with different SGBDs (MySql,  MariaSql, MSSQL, others) to store and process **InfrastructureFP** IT system information.
 
 Based on main requirement "**2. High availability**" all subsystems should have possibility to run (to be executed) as in single node mode, as in OS cluster mode.
 
