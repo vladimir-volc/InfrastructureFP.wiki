@@ -27,4 +27,4 @@ Based on main requirement "**4. Distributivity and Flexibility**" it is proposed
 
 See the following diagram for **InfrastructureFP** subsystem's dependences:
 
-**InfrastructureFPAdministration** <-**InfrastructureFPEvents** <-**InfrastructureFPProcesses** <-**InfrastructureFPData**
+**InfrastructureFPAdministration** <- **InfrastructureFPEvents** <- **InfrastructureFPProcesses** <- **InfrastructureFPData**
