@@ -19,7 +19,7 @@ Based on main requirement "**1. Сross-platform support**" it is decided that co
 
 Based on main requirement "**1. Сross-platform support**" the **InfrastructureFP** IT system should have possibility to work with different SGBDs (MySql,  MariaSql, MSSSQL, others) to store and process **InfrastructureFP** IT system information.
 
-Based on main requirement "**2. High availability**" all subsystems should have possibility to run (to be executed) as in single node regime, as in OS cluster mode.
+Based on main requirement "**2. High availability**" all subsystems should have possibility to run (to be executed) as in single node mode, as in OS cluster mode.
 
 Based on main requirement "**3. High security**" it is decided to use most secure technics for used processes (authentication, data transfer, so on...)
 
@@ -36,3 +36,12 @@ Based on main requirement "**4. Distributivity and Flexibility**" it is proposed
 See the following diagram for **InfrastructureFP** subsystem's dependences:
 
 **InfrastructureFPAdministration** <- **InfrastructureFPEvents** <- **InfrastructureFPProcesses** <- **InfrastructureFPData**
+
+
+**High Level project plan**:
+
+1. _Release 1_ should contain subsystems **InfrastructureFPAdministration**, **InfrastructureFPEvents**.
+
+2. _Release 2_ should contain subsystems **InfrastructureFPAdministration**, **InfrastructureFPEvents**, **InfrastructureFPProcesses**.
+
+3. _Release 3_ should contain subsystems **InfrastructureFPAdministration**, **InfrastructureFPEvents**, **InfrastructureFPProcesses**, **InfrastructureFPData**.
