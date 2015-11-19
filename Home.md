@@ -38,7 +38,7 @@ See the following diagram for **InfrastructureFP** subsystem's dependences:
 **InfrastructureFPAdministration** <- **InfrastructureFPEvents** <- **InfrastructureFPProcesses** <- **InfrastructureFPData**
 
 
-**High Level project plan**:
+**High Level Project Plan**:
 
 1. _Release 1_ should contain subsystems **InfrastructureFPAdministration**, **InfrastructureFPEvents**.
 
