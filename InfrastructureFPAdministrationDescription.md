@@ -1,4 +1,0 @@
-**InfrastructureFPAdministration Description**
-
-
-One copy of **"InfrastructureFPAdministration"** service should exist in the whole **"InfrastructureFP"** environment, which can be installed on single phisical server (OS) in single executon mode or on phisical high available server (OS) cluster in cluster execution mode. The goal of **"InfrastructureFPAdministration"** service is to provide administration and management application interface for whole **"InfrastructureFP"** environment (services, agents, users, access control lists, flows, so on). The **"InfrastructureFPAdministration"** service is a central and responsible (critical) service in whole **"InfrastructureFP"** environment. 
