@@ -37,7 +37,7 @@ See the following diagram for **InfrastructureFP** subsystem's dependences:
 
 **InfrastructureFPAdministration** <- **InfrastructureFPEvents** <- **InfrastructureFPProcesses** <- **InfrastructureFPData**
 
-![diagram for InfrastructureFP subsystem's dependences](https://github.com/vladimir-volc/InfrastructureFP/ServicesDependacy.png)
+![diagram for InfrastructureFP subsystem's dependences](https://github.com/vladimir-volc/InfrastructureFP/blob/master/Documentation/Images/ServicesDependacy.png)
 
 **High Level Project Plan**:
 
